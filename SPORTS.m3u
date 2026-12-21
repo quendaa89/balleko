@@ -1,7 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="CBS Sports Network HD US" tvg-logo="https://i.imgur.com/A8CnA8g.png" group-title="Sports",CBS Sports Network HD US
+#EXTINF:-1 tvg-name="ABC 7 New York" tvg-logo="https://i.imgur.com/SkHxsJG.png" group-title="Sports",ABC 7 New York
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363dd7e/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZDdlOjE3OTc4MjIwNjYyNDA6Y2RubGl2ZXR2LnR2OmUxZGRlOTZkNDU2Yzc4NzQuNTBjMTEzYWMwMTA3ZDIyN2E3NTFhM2NlZDEyMTljM2I2MGYzMTBiZDllNWFlOWQzMDlkMDU3ODJkMTVjYzFjNQ
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363da56/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkYTU2OjE3OTc4MjU2ODExNjc6Y2RubGl2ZXR2LnR2OmQyMzY3M2EzNDg1NTRlZDIuNDQ0NTdmMmY3NDU0Mzk3NjUwN2YxYjc3NGI3OGEyOTE3OGRkZTk0NDNkZmJjNmZiMDgyY2ZlNDEyNzZkMzAwZg
+
+#EXTINF:-1 tvg-name="Golf Channel HD US" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-title="Sports",Golf Channel HD US
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf2e/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjJlOjE3OTc4MjU2ODExNDg6Y2RubGl2ZXR2LnR2OjM4NDBiNjBiMjk4ZjVhY2UuNmNmYzgxMjczYTk0YjZkYTI4NGQ3MTcxYjdkNmMzMWI3YjljMWU3Y2IyNzMxYmI4YzQ2MDk1MzdkMjc1ZjJlOA
 
