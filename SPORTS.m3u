@@ -1,7 +1,17 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Sport 1 IL" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="Sports",Sport 1 IL
+#EXTINF:-1 tvg-name="Sport TV 3 PT" tvg-logo="https://i.imgur.com/Kte0JHs.png" group-title="Sports",Sport TV 3 PT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641352/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzUyOjE3OTg2NjA4NjEzOTE6Y2RubGl2ZXR2LnR2OjFiMGYxNWUyZDUxOTg0YmEuMzhiYTYwOTE5MGZjZTE1NjVmODk3YmVlYjNjY2FhYzkyN2M3YTI5ODAzZTA5MDZhNWRlN2QwNjhlNjk2N2Q0Yw
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa78/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTc4OjE3OTg2NjgwNTAyNzg6Y2RubGl2ZXR2LnR2OmNkODViYzYwNjBkMzlmODAuZDFjNDI5N2Y2YmNhMDQ1ZTRlODhiYTYxODQxYjkwNTgxODAyNDJjMTA4MWI2YTBiNTBhOTljNjQyODUzZDI1Mw
+
+#EXTINF:-1 tvg-name="Sportdigital Fussball FHD DE" tvg-logo="https://i.imgur.com/NDbWxqF.png" group-title="Sports",Sportdigital Fussball FHD DE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7e0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2UwOjE3OTg2NjgwNTAyODA6Y2RubGl2ZXR2LnR2OjA3MmJhYTFlMDNlNDBkYWMuNWI5MTFmYmQ2YTc3NjZiMzUzMzU1MTNlYjMwNTQ4OWIxNjFhZTE3YTcxYWYzODQ0ZTA2M2MyZmFmOGJiNGI0NQ
+
+#EXTINF:-1 tvg-name="TRT Spor HD TR" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Sports",TRT Spor HD TR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5d4/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWQ0OjE3OTg2NjgwNTAzMDk6Y2RubGl2ZXR2LnR2OmEzNDhjZmJmMzE3NTI1ZjUuMzNlOTczMDY2NWFlMDlkMzEyNDhjYzc5NTE3ZTU1MmMwYmZhODFmNzU2OTUwMGVjMGM2MmJlNGZkMDVjYjAwYQ
 
