@@ -1,7 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="ESPN U FHD US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN U FHD US
+#EXTINF:-1 tvg-name="NHL Network HD US" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="Sports",NHL Network HD US
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceff/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZmOjE3OTg4MDg0NDk3NTY6Y2RubGl2ZXR2LnR2OmRmYWU1YzMyZjViNWY4NDkuZmQzZjQ1YmFiNWI2YWUwNGQ1NzFhYWVhMTM0M2E3YTc2ZjVlM2NmMzhmMjFkMTM0MzkzYmQ5YWE3ZmJmZTJlMw
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTg4MTU2ODc3MTk6Y2RubGl2ZXR2LnR2OjJlYmQzYTM3MWQ3Yzc2ZmUuN2EwNWE1NmUxZjljNzg4YjQ2MGQ1NTFjN2VhOWM3OWJlYzQyY2FkYzZjYjI0YjM5ZjBjZWI1NTA2NWUxNTViOA
+
+#EXTINF:-1 tvg-name="TSN 1 FHD CA" tvg-logo="https://i.imgur.com/odCNBZP.png" group-title="Sports",TSN 1 FHD CA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed37/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDM3OjE3OTg4MTU2ODc3MTA6Y2RubGl2ZXR2LnR2OmE1ODA0NjM3ODdjMGU3MDEuNjY2NThmOTZjZDQ2ODJhYzczMDcwNGY5NTdlZGYzOTUwYTk4ZTdlZDM2MTI5YzM4OTJhMzQ5OWEyMTIwYmJlNw
 
